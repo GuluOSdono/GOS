@@ -34,6 +34,7 @@ a partir que começar a ficar dahora mesmo o guluos, vou colocar o codigo fonte 
 canal youtube: @guluos
 
 ---------------------------------------- ENGLISH -------------------------------------------
+
 GOS - GuluOS
 
 GOS is a 32-bit operating system (current version) written in Assembly and C. It has its own languages, .gos and .gsc—one for software and games (.gos) and the other for system and app configs (.gsc).

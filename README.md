@@ -78,6 +78,12 @@ Once GuluOS starts getting really dope, I'll drop the source code for you guys t
 YouTube channel: @guluos
 
 Fotos \ Photos
+
 <img width="727" height="461" alt="image" src="https://github.com/user-attachments/assets/883ab397-4429-4f72-b8c7-38969fe6b172" />
 <img width="725" height="461" alt="image" src="https://github.com/user-attachments/assets/beb5a479-868b-4863-8264-6dbc08402afe" />
 <img width="646" height="458" alt="image" src="https://github.com/user-attachments/assets/6196b039-f463-4a74-91e5-f4cd9563c2ed" />
+<img width="722" height="403" alt="image" src="https://github.com/user-attachments/assets/dd615fe2-db0b-4ded-95a5-b7131d54ba7c" />
+<img width="1024" height="771" alt="image" src="https://github.com/user-attachments/assets/c6096870-ab0c-45a7-80af-810410e0a44b" />
+<img width="1025" height="768" alt="image" src="https://github.com/user-attachments/assets/6b1010ec-c5cc-4972-859c-8576a1727673" />
+
+
